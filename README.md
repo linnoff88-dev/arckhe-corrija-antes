@@ -2,7 +2,7 @@
 
 # corrija-antes — o relógio de quem defende
 
-[![Corrija antes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/)
+[![Corrija antes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -69,13 +69,13 @@ Código de saída: `0` = nada para AGORA · `1` = tem item AGORA · `2` = erro d
 
 | Kit | Para quê |
 |---|---|
-| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | testa se suas ferramentas ainda confiam em certificados vazados e se o PHP tem a falha PHP2Shell |
-| [blinda-site](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | diagnóstico do site por dentro: plano, backup, simulação e níveis de risco |
-| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | as 5 brechas mais comuns de app feito com IA, testadas na sua cópia de teste |
-| [agente-blindado](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | 5 travas contra injeção de prompt e 10 ataques para testar o seu agente |
-| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | nota do seu harness de agente e uma caixa Docker descartável, sem rede e sem `.env` |
-| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | modelo aberto sem trava, usado só para defesa, rodando na sua máquina |
-| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | backup em 3 camadas dos seus repositórios contra bloqueio ou invasão |
+| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | testa se suas ferramentas ainda confiam em certificados vazados e se o PHP tem a falha PHP2Shell |
+| [blinda-site](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | diagnóstico do site por dentro: plano, backup, simulação e níveis de risco |
+| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | as 5 brechas mais comuns de app feito com IA, testadas na sua cópia de teste |
+| [agente-blindado](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | 5 travas contra injeção de prompt e 10 ataques para testar o seu agente |
+| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | nota do seu harness de agente e uma caixa Docker descartável, sem rede e sem `.env` |
+| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | modelo aberto sem trava, usado só para defesa, rodando na sua máquina |
+| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html) | backup em 3 camadas dos seus repositórios contra bloqueio ou invasão |
 
 ## Testes
 
@@ -84,4 +84,4 @@ python3 testes/run.py        # 82 testes com dados inventados
 python3 testes/gera_exemplo.py   # refaz o relatório de exemplo
 ```
 
-Python 3, sem dependências. Conteúdo autoral. Licença [MIT](LICENSE). Mais em [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-corrija-antes).
+Python 3, sem dependências. Conteúdo autoral. Licença [MIT](LICENSE). Mais em [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/index.html).
