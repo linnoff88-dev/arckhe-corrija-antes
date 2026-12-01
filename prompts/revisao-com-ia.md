@@ -43,4 +43,4 @@ Depois da tabela, no máximo 5 linhas: o que você N�fO conseguiu revisar e po
 3. Rode de novo `python3 relogio.py --blocos codigo --repo <pasta>`.
 4. Se aparecer segredo, **troque a chave no painel do serviço**. Apagar do arquivo nêo basta, porque ela continua no histórico do git.
 
-Kits ARCKH� para ir mais fundo: [invada-seu-proprio-app](https://linnoff88-dev.github.io/ (as 5 brechas de app feito com IA) e [agente-blindado](https://linnoff88-dev.github.io/ (injeçêo de prompt em agentes).
+Kits ARCKH� para ir mais fundo: [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-corrija-antes/ (as 5 brechas de app feito com IA) e [agente-blindado](https://linnoff88-dev.github.io/arckhe-corrija-antes/ (injeçêo de prompt em agentes).

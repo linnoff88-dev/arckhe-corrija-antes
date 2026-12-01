@@ -2,7 +2,7 @@
 
 # corrija-antes â€” the defenderâ€™s clock
 
-[![Corrija antes](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Corrija antes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-corrija-antes/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
@@ -12,14 +12,14 @@ In July 2026, open AI models were 4 to 7 months behind closed models in offensiv
 
 ## ðŸ“– User guide
 
-Full guide, with video: **https://linnoff88-dev.github.io/
+Full guide, with video: **https://linnoff88-dev.github.io/arckhe-corrija-antes/
 
 Video: [China released the hacker AI that OpenAI locked away for free](https://www.youtube.com/watch?v=1WFT-VgGuPM) Â· [vertical version](https://youtube.com/shorts/-R65CemeRvc)
 
 ## Try it in 1 minute
 
 ```bash
-git clone https://github.com/linnoff88-dev/corrija-antes.git
+git clone https://github.com/linnoff88-dev/arckhe-corrija-antes.git
 cd corrija-antes
 python3 relogio.py --repo ~/seu-projeto --saida relatorio
 ```
@@ -69,13 +69,13 @@ Exit code: `0` = nothing marked AGORA (NOW) Â· `1` = an item is marked AGORA (
 
 | Kit | What it does |
 |---|---|
-| [auditoria-seguranca](https://linnoff88-dev.github.io/ | checks whether your tools still trust leaked certificates and whether PHP has the PHP2Shell flaw |
-| [blinda-site](https://linnoff88-dev.github.io/ | internal website diagnosis: plan, backup, simulation, and risk levels |
-| [invada-seu-proprio-app](https://linnoff88-dev.github.io/ | the 5 most common gaps in AI-built apps, tested on your test copy |
-| [agente-blindado](https://linnoff88-dev.github.io/ | 5 safeguards against prompt injection and 10 attacks to test your agent |
-| [caixa-do-agente](https://linnoff88-dev.github.io/ | score for your agent harness and a disposable Docker box, with no network and no `.env` |
-| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/ | an unrestricted open model used only for defense, running on your machine |
-| [protegendo-seus-repos](https://linnoff88-dev.github.io/ | 3-layer backup for your repositories against lockout or intrusion |
+| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | checks whether your tools still trust leaked certificates and whether PHP has the PHP2Shell flaw |
+| [blinda-site](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | internal website diagnosis: plan, backup, simulation, and risk levels |
+| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | the 5 most common gaps in AI-built apps, tested on your test copy |
+| [agente-blindado](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | 5 safeguards against prompt injection and 10 attacks to test your agent |
+| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | score for your agent harness and a disposable Docker box, with no network and no `.env` |
+| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | an unrestricted open model used only for defense, running on your machine |
+| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | 3-layer backup for your repositories against lockout or intrusion |
 
 ## Tests
 

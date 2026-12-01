@@ -28,7 +28,7 @@ Se quiser que o relógio rode toda segunda e grave o relatório (ele continua s�
 ```bash
 crontab -e
 # acrescente a linha (troque o caminho do kit e do projeto):
-0 9 * * 1 python3 ~/corrija-antes/relogio.py --repo ~/seu-projeto --saida ~/relogio/$(date +\%F) >/dev/null 2>&1
+0 9 * * 1 python3 ~/arckhe-corrija-antes/relogio.py --repo ~/seu-projeto --saida ~/relogio/$(date +\%F) >/dev/null 2>&1
 ```
 
 No cron o PATH é curto: programas instalados na sua pasta (ex.: npm em `~/.npm-global`) podem sair como SEM TESTE. Se quiser, comece a linha com `PATH=$HOME/.npm-global/bin:/usr/local/bin:/usr/bin:/bin`.

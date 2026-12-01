@@ -2,7 +2,7 @@
 
 # corrija-antes ê¢â¬â el reloj de quien defiende
 
-[![Corrija antes](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Corrija antes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-corrija-antes/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -12,14 +12,14 @@ En julio de 2026, las IA abiertas estaban de 4 a 7 meses detrêÂ¡s de las ce
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa, con el video: **https://linnoff88-dev.github.io/
+GuêÂ­a completa, con el video: **https://linnoff88-dev.github.io/arckhe-corrija-antes/
 
 Video: [China liberêÂ³ gratis la IA hacker que OpenAI bloqueêÂ³](https://www.youtube.com/watch?v=1WFT-VgGuPM) êÂ· [versiêÂ³n vertical](https://youtube.com/shorts/-R65CemeRvc)
 
 ## Prueba en 1 minuto
 
 ```bash
-git clone https://github.com/linnoff88-dev/corrija-antes.git
+git clone https://github.com/linnoff88-dev/arckhe-corrija-antes.git
 cd corrija-antes
 python3 relogio.py --repo ~/seu-projeto --saida relatorio
 ```
@@ -69,13 +69,13 @@ CêÂ³digo de salida: `0` = nada para AHORA êÂ· `1` = hay elementos AHOR
 
 | Kit | Para quêÂ© sirve |
 |---|---|
-| [auditoria-seguranca](https://linnoff88-dev.github.io/ | comprueba si tus herramientas aêÂºn confêÂ­an en certificados filtrados y si PHP tiene la vulnerabilidad PHP2Shell |
-| [blinda-site](https://linnoff88-dev.github.io/ | diagnêÂ³stico interno del sitio: plan, copia de seguridad, simulaciêÂ³n y niveles de riesgo |
-| [invada-seu-proprio-app](https://linnoff88-dev.github.io/ | las 5 brechas mêÂ¡s comunes de una aplicaciêÂ³n hecha con IA, probadas en tu copia de prueba |
-| [agente-blindado](https://linnoff88-dev.github.io/ | 5 bloqueos contra la inyecciêÂ³n de prompts y 10 ataques para probar tu agente |
-| [caixa-do-agente](https://linnoff88-dev.github.io/ | evaluaciêÂ³n de tu harness de agente y una caja Docker descartable, sin red ni `.env` |
-| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/ | modelo abierto sin restricciones, usado solo para defensa y ejecutado en tu computadora |
-| [protegendo-seus-repos](https://linnoff88-dev.github.io/ | copia de seguridad en 3 capas de tus repositorios contra bloqueos o intrusiones |
+| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | comprueba si tus herramientas aêÂºn confêÂ­an en certificados filtrados y si PHP tiene la vulnerabilidad PHP2Shell |
+| [blinda-site](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | diagnêÂ³stico interno del sitio: plan, copia de seguridad, simulaciêÂ³n y niveles de riesgo |
+| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | las 5 brechas mêÂ¡s comunes de una aplicaciêÂ³n hecha con IA, probadas en tu copia de prueba |
+| [agente-blindado](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | 5 bloqueos contra la inyecciêÂ³n de prompts y 10 ataques para probar tu agente |
+| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | evaluaciêÂ³n de tu harness de agente y una caja Docker descartable, sin red ni `.env` |
+| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | modelo abierto sin restricciones, usado solo para defensa y ejecutado en tu computadora |
+| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-corrija-antes/ | copia de seguridad en 3 capas de tus repositorios contra bloqueos o intrusiones |
 
 ## Pruebas
 
