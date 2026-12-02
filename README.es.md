@@ -65,7 +65,7 @@ CêÂ³digo de salida: `0` = nada para AHORA êÂ· `1` = hay elementos AHOR
 5. ê°Å¸Â¤â **IA** (Claude Code, Codex o modelo local) revisa tu cêÂ³digo con el [prompt de revisiêÂ³n](prompts/revisao-com-ia.md) (en portuguêÂ©s).
 6. ê¢Å¡â¢ê¯Â¸Â **Script** vuelve a ejecutarse para confirmar; opcional: todos los lunes mediante cron.
 
-## Para profundizar (kits ARCKHê de auditorêÂ­a y diagnêÂ³stico)
+## Para profundizar (kits ARCKHÉ de auditorêÂ­a y diagnêÂ³stico)
 
 | Kit | Para quêÂ© sirve |
 |---|---|
@@ -84,4 +84,4 @@ python3 testes/run.py        # 82 pruebas con datos inventados
 python3 testes/gera_exemplo.py   # vuelve a generar el informe de ejemplo
 ```
 
-Python 3, sin dependencias. Contenido original. Licencia [MIT](LICENSE). MêÂ¡s en [ARCKHê AI](https://ARCKHê AI).
+Python 3, sin dependencias. Contenido original. Licencia [MIT](LICENSE). MêÂ¡s en [ARCKHÉ AI](https://ARCKHÉ AI).
