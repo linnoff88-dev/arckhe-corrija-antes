@@ -84,4 +84,4 @@ python3 testes/run.py        # 82 tests with invented data
 python3 testes/gera_exemplo.py   # regenerates the sample report
 ```
 
-Python 3, no dependencies. Original content. [MIT License](LICENSE). More at [ARCKHÉ AI](https://ARCKHÉ AI).
+Python 3, no dependencies. Original content. [MIT License](LICENSE). More at [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
