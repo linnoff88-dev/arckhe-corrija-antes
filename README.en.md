@@ -2,7 +2,7 @@
 
 # corrija-antes â€” the defenderâ€™s clock
 
-[![Corrija antes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-corrija-antes/
+[![Corrija antes](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/)](https://linnoff88-dev.github.io/arckhe-corrija-antes/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
