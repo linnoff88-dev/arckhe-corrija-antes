@@ -2,7 +2,7 @@
 
 # corrija-antes — el reloj de quien defiende
 
-[![Corrija antes](guia/assets/banner-es.jpg)](https://inematds.github.io/corrija-antes/guia/es/)
+[![Corrija antes](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ En julio de 2026, las IA abiertas estaban de 4 a 7 meses detrás de las cerradas
 
 ## 📖 Guía de uso
 
-Guía completa, con el video: **https://inematds.github.io/corrija-antes/guia/es/**
+Guía completa, con el video: **https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/es/**
 
 Video: [China liberó gratis la IA hacker que OpenAI bloqueó](https://www.youtube.com/watch?v=1WFT-VgGuPM) · [versión vertical](https://youtube.com/shorts/-R65CemeRvc)
 
@@ -69,13 +69,13 @@ Código de salida: `0` = nada para AHORA · `1` = hay elementos AHORA · `2` = e
 
 | Kit | Para qué sirve |
 |---|---|
-| [auditoria-seguranca](https://inematds.github.io/auditoria-seguranca/guia/) | comprueba si tus herramientas aún confían en certificados filtrados y si PHP tiene la vulnerabilidad PHP2Shell |
-| [blinda-site](https://inematds.github.io/blinda-site/guia/) | diagnóstico interno del sitio: plan, copia de seguridad, simulación y niveles de riesgo |
-| [invada-seu-proprio-app](https://inematds.github.io/invada-seu-proprio-app/guia/) | las 5 brechas más comunes de una aplicación hecha con IA, probadas en tu copia de prueba |
-| [agente-blindado](https://inematds.github.io/agente-blindado/guia/) | 5 bloqueos contra la inyección de prompts y 10 ataques para probar tu agente |
-| [caixa-do-agente](https://inematds.github.io/caixa-do-agente/guia/) | evaluación de tu harness de agente y una caja Docker descartable, sin red ni `.env` |
-| [ia-sem-censura-defensiva](https://inematds.github.io/ia-sem-censura-defensiva/guia/) | modelo abierto sin restricciones, usado solo para defensa y ejecutado en tu computadora |
-| [protegendo-seus-repos](https://inematds.github.io/protegendo-seus-repos/guia/) | copia de seguridad en 3 capas de tus repositorios contra bloqueos o intrusiones |
+| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-auditoria-seguranca/guia/) | comprueba si tus herramientas aún confían en certificados filtrados y si PHP tiene la vulnerabilidad PHP2Shell |
+| [blinda-site](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/) | diagnóstico interno del sitio: plan, copia de seguridad, simulación y niveles de riesgo |
+| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/) | las 5 brechas más comunes de una aplicación hecha con IA, probadas en tu copia de prueba |
+| [agente-blindado](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/) | 5 bloqueos contra la inyección de prompts y 10 ataques para probar tu agente |
+| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-caixa-do-agente/guia/) | evaluación de tu harness de agente y una caja Docker descartable, sin red ni `.env` |
+| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/) | modelo abierto sin restricciones, usado solo para defensa y ejecutado en tu computadora |
+| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/) | copia de seguridad en 3 capas de tus repositorios contra bloqueos o intrusiones |
 
 ## Pruebas
 
