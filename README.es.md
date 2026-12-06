@@ -84,4 +84,4 @@ python3 testes/run.py        # 82 pruebas con datos inventados
 python3 testes/gera_exemplo.py   # vuelve a generar el informe de ejemplo
 ```
 
-Python 3, sin dependencias. Contenido original. Licencia [MIT](LICENSE). Más en [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-corrija-antes).
+Python 3, sin dependencias. Contenido original. Licencia [MIT](LICENSE). Más en [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-corrija-antes/).
