@@ -2,7 +2,7 @@
 
 # corrija-antes — el reloj de quien defiende
 
-[![Corrija antes](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/es/)
+[![Corrija antes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -19,7 +19,7 @@ Video: [China liberó gratis la IA hacker que OpenAI bloqueó](https://www.youtu
 ## Prueba en 1 minuto
 
 ```bash
-git clone https://github.com/inematds/corrija-antes.git
+git clone https://github.com/linnoff88-dev/arckhe-corrija-antes.git
 cd corrija-antes
 python3 relogio.py --repo ~/seu-projeto --saida relatorio
 ```
@@ -69,13 +69,13 @@ Código de salida: `0` = nada para AHORA · `1` = hay elementos AHORA · `2` = e
 
 | Kit | Para qué sirve |
 |---|---|
-| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-auditoria-seguranca/guia/) | comprueba si tus herramientas aún confían en certificados filtrados y si PHP tiene la vulnerabilidad PHP2Shell |
-| [blinda-site](https://linnoff88-dev.github.io/arckhe-blinda-site/guia/) | diagnóstico interno del sitio: plan, copia de seguridad, simulación y niveles de riesgo |
-| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-invada-seu-proprio-app/guia/) | las 5 brechas más comunes de una aplicación hecha con IA, probadas en tu copia de prueba |
-| [agente-blindado](https://linnoff88-dev.github.io/arckhe-agente-blindado/guia/) | 5 bloqueos contra la inyección de prompts y 10 ataques para probar tu agente |
-| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-caixa-do-agente/guia/) | evaluación de tu harness de agente y una caja Docker descartable, sin red ni `.env` |
-| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-ia-sem-censura-defensiva/guia/) | modelo abierto sin restricciones, usado solo para defensa y ejecutado en tu computadora |
-| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-protegendo-seus-repos/guia/) | copia de seguridad en 3 capas de tus repositorios contra bloqueos o intrusiones |
+| [auditoria-seguranca](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | comprueba si tus herramientas aún confían en certificados filtrados y si PHP tiene la vulnerabilidad PHP2Shell |
+| [blinda-site](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | diagnóstico interno del sitio: plan, copia de seguridad, simulación y niveles de riesgo |
+| [invada-seu-proprio-app](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | las 5 brechas más comunes de una aplicación hecha con IA, probadas en tu copia de prueba |
+| [agente-blindado](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | 5 bloqueos contra la inyección de prompts y 10 ataques para probar tu agente |
+| [caixa-do-agente](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | evaluación de tu harness de agente y una caja Docker descartable, sin red ni `.env` |
+| [ia-sem-censura-defensiva](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | modelo abierto sin restricciones, usado solo para defensa y ejecutado en tu computadora |
+| [protegendo-seus-repos](https://linnoff88-dev.github.io/arckhe-corrija-antes/guia/) | copia de seguridad en 3 capas de tus repositorios contra bloqueos o intrusiones |
 
 ## Pruebas
 
@@ -84,4 +84,4 @@ python3 testes/run.py        # 82 pruebas con datos inventados
 python3 testes/gera_exemplo.py   # vuelve a generar el informe de ejemplo
 ```
 
-Python 3, sin dependencias. Contenido original. Licencia [MIT](LICENSE). Más en [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-corrija-antes/).
+Python 3, sin dependencias. Contenido original. Licencia [MIT](LICENSE). Más en [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-corrija-antes/).
